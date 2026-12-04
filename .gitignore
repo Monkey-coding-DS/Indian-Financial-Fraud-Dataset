@@ -1,0 +1,62 @@
+# Project datasets, including raw CSV files and derived exports
+/data/
+
+# Local database files and dumps
+*.dump
+*.backup
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+*.sql
+
+# Project SQL sources
+!/sql/*.sql
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.pgpass
+pgpass.conf
+
+# Python virtual environments, caches, and build artifacts
+/.venv/
+/venv/
+/env/
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+/build/
+/dist/
+*.egg-info/
+
+# Jupyter checkpoints and local editor files
+.ipynb_checkpoints/
+/.vscode/*
+!/.vscode/settings.json
+!/.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# System files and local logs
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
